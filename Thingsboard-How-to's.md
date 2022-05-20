@@ -11,3 +11,9 @@
 2. Create Customer
 3. Click on their name and select "Manage users"
 4. Add a customer
+
+## Create Device
+1. Login to reserve admin
+2. Create Device
+3. Assign to customer (reserve)
+
