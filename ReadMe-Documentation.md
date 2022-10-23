@@ -100,4 +100,3 @@ The stored data will be processed using the location of each tower to calculate 
 ## Stakeholders
 
 ![logo](https://drive.google.com/uc?export=view&id=13Y59BjOoeLKtbZSmDV_XXzgq94GKiym4)
-fyfpVsIMZTPP0TLqD-MiY/edit?usp=sharing)
