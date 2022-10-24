@@ -6,4 +6,3 @@ The team applied for the project prizes:
 :star2: [Innovation](https://docs.google.com/document/d/1c29Y9sHsEYLJg23NLXP9BdJlUtcwUjp8SZ2BmrO9PXg/edit?usp=sharing)
 :star2: [Fit For Purpose](https://docs.google.com/document/d/11x2A3YgqW72_aVy18rfMq_rOf4oSDgeUofdt2MQGSio/edit?usp=sharing)
 :star2: [Software Engineering Excellence](https://docs.google.com/document/d/127A_jwMrL2Vv6bNzcveIlEo8ST7ybWA3v9lvyleweHw/edit?usp=sharing)
-:star2:
