@@ -7,4 +7,4 @@ The team made use of DiagramsIO, Visual Paradigm and Lucid Chart for planning th
 ## Achitecture Iterations
 - :red_circle:[Version 1: Layered](https://drive.google.com/file/d/1gp8YYCbkMdrXo9ruzyGhjYSp8760cAeI/view?usp=sharing)
 - :orange_circle:[Version 2: Service Oriented Architecture](https://drive.google.com/file/d/1SlFSYaA51lz6fOVN9PE4YqnP7NmSKAi8/view?usp=sharing)
-- :green_circle:[Verstion 3: SOA and Event Driven Architecture)(https://drive.google.com/file/d/19EXHH-W-bGVqA9HMzEWXI6uTmE63CPm2/view?usp=sharing)
+- :green_circle:[Verstion 3: SOA and Event Driven Architecture](https://drive.google.com/file/d/19EXHH-W-bGVqA9HMzEWXI6uTmE63CPm2/view?usp=sharing)
