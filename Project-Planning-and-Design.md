@@ -10,8 +10,10 @@ The team made use of DiagramsIO, Visual Paradigm and Lucid Chart for planning th
 - :green_circle:[Verstion 3: SOA and Event Driven Architecture](https://drive.google.com/file/d/19EXHH-W-bGVqA9HMzEWXI6uTmE63CPm2/view?usp=sharing)
 
 ### Design Patterns
-- :scroll:[Facade]()
-- :scroll:[Facade]()
+- :scroll:[Facade](https://drive.google.com/file/d/1OwJlt4fkY2-nXIxZfIAm-iTfai-oHcvR/view?usp=sharing)
+- :scroll:[Strategy](https://drive.google.com/file/d/1DwP-ExAT-4gRuLfWEslKbWtA7mh2Quce/view?usp=sharing)
+- :scroll:[Template](https://drive.google.com/file/d/1QmXTbiKpgMUS2aVBF04CbZgwHu0Xtz-G/view?usp=sharing)
+- :scroll:[Observer](https://drive.google.com/file/d/1_Ue71Epnbwp2fxzdFvi4JpasCVT2SKCH/view?usp=sharing)
 
 ## Algorithm Planning
 - :scroll:[Processing Bus planning](https://drive.google.com/file/d/1bZit4EeABe6oIlM8i66K1yRbuLddMS3z/view?usp=sharing)
