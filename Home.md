@@ -1,3 +1,3 @@
 Welcome to the Pure-LoRa-Tracking wiki.
 
-Please Use the links to your right.
+Please use the links to your right.
