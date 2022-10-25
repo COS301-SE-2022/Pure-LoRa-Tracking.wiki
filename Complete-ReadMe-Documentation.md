@@ -26,6 +26,12 @@ The stored data will be processed using the location of each tower to calculate 
 - :camera_flash: [Harbinger - Demo 3](https://drive.google.com/file/d/1Lxx42RLoIJ9rDvSbeuKfnR4WLwDHWXwt/view?usp=sharing)
 - :camera_flash: [Harbinger - Demo 4](https://drive.google.com/file/d/1A0oEvMFgdpZlGHGqn4_1DEZmf4qh1Bdb/view?usp=sharing)
 
+# Demo Slides
+- :page_facing_up: [Demo 1](https://drive.google.com/file/d/1TcUy3U_vxuM2DACCibab4nvnwVO_b9-W/view?usp=sharing)
+- :page_facing_up: [Demo 2](https://docs.google.com/presentation/d/1YO5ET541524Pc4hGJHr1deyaFmxtoY9T/edit?usp=sharing&ouid=115817973913814270069&rtpof=true&sd=true)
+- :page_facing_up: [Demo 3](https://docs.google.com/presentation/d/1OAEsCb4phulIG-5MTMfch9rJaAkIaRi7/edit?usp=sharing&ouid=115817973913814270069&rtpof=true&sd=true)
+- :page_facing_up: [Demo 4](https://docs.google.com/presentation/d/1olX7U-AnmhQn6ogmflD2vD11jzmnZiBu/edit?usp=sharing&ouid=115817973913814270069&rtpof=true&sd=true)
+
 ## Documentation
 ### Project Day
 - :camera_flash: [Project Day Demo](https://drive.google.com/file/d/1Ar_Q9at2GYO3TJcUI9TfhWGdDBgVqaxi/view?usp=sharing)
